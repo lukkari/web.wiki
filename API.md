@@ -1,14 +1,14 @@
 ## API methods list
 
-* /api/Group
-* /api/Group/:id
-* /api/Teacher
-* /api/Teacher/:id
-* /api/Room
-* /api/Room/:id
-* /api/Filter
-* /api/Filter/:id
-* /api/Schedule
+* [/api/Group](#apigroup)
+* [/api/Group/:id](#apigroupid)
+* [/api/Teacher](#apiteacher)
+* [/api/Teacher/:id](#apiteacherid)
+* [/api/Room](#apiroom)
+* [/api/Room/:id](#apiroomid)
+* [/api/Filter](#apifilter)
+* [/api/Filter/:id](#apifilterid)
+* [[/api/Schedule/:search|API#apischedulesearch]]
 
 ## Parameters
 
