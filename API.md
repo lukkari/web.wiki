@@ -12,6 +12,9 @@
 
 ## Parameters
 
+*client_id*: id of your app  
+*api_key*: api key that is generated using private key
+
 *Example:* `/api/Schedule/Test?week=22`
 
 This query returns schedule of Test from week 22
