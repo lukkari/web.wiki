@@ -5,7 +5,7 @@
 ## Get schedule by week
 
 ```
-GET /Schedule/:search/:week
+GET /Schedule/:search?w=:week
 ```
 
 **Parameters**
