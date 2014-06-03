@@ -5,19 +5,21 @@
 ## Get schedule by week
 
 ```
-GET /Schedule/:week
+GET /Schedule/:search/:week
 ```
 
 **Parameters**
 
 | Name | Type | Description |
 |------|------|-------------|
+| search | String | find this string schedule |
 | week | Number | week of needed schedule |
 
 **Example**
 
 ```json
 {
+ "search" : "Kulmala Riikka",
  "week" : "23"
 }
 ```
