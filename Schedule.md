@@ -12,7 +12,7 @@ GET /Schedule/:search?w=:week
 
 | Name | Type | Description |
 |------|------|-------------|
-| search | String | find this string schedule |
+| search | String | find this string's schedule |
 | week | Number | week of needed schedule |
 
 **Example**
