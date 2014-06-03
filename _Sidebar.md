@@ -1,3 +1,3 @@
 # API
 
-* [Group](./group)
+* [Group](./Group)
