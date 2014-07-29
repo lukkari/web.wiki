@@ -56,13 +56,12 @@ GET /Schedule/:search?w=:week
     "subjects" : [
       {
         "_id" : "531309daa129d74320568659",
-        "days" : [
-          {
-            "_id" : "531309daa129d7432056865a",
-            "duration" : 4,
-            "date" : "2014-03-06T10:15:00.000Z"
-          }
-        ],
+        "date" : "2014-09-18T12:15:00.000Z",
+        "duration" : 2,
+        "subject" : {
+          "_id" : "531309daa129d7432056865a",
+          "name" : "Subject name"
+        },
         "teachers" : [
           {
             "_id" : "531306e7315ac99a19a796a3",
@@ -78,8 +77,7 @@ GET /Schedule/:search?w=:week
           {
             "_id" : "531306e7315ac99a19a796cc",
             "name" : "B3055 Kirjamo"}
-        ],
-        "name" : "Tietojohtaminen"
+        ]
       }
     ]
   },
