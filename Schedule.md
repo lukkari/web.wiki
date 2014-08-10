@@ -29,30 +29,23 @@ GET /Schedule/:search?w=:week
 ```json
 {
 "title" : "Kulmala Riikka",
+"week" : 13,
 "weekdays" : [
   {
-    "week" : 13,
     "weekday" : {
       "name" : "Monday",
       "num" : 1
     },
-    "date" : {
-      "day" : 24,
-      "month" : 2
-    },
+    "date" : "2014-09-21T21:00:00.000Z",
     "subjects" : []
   },
 
   {
-    "week" : 13,
     "weekday" : {
       "name" : "Tuesday",
       "num" : 2
     },
-    "date" : {
-      "day" : 25,
-      "month":2
-    },
+    "date" :  "2014-09-21T21:00:00.000Z",
     "subjects" : [
       {
         "_id" : "531309daa129d74320568659",
