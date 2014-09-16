@@ -63,7 +63,7 @@ Complete list of gulp commands and descriptions could be found here: [Gulp tasks
 
 Application require a couple of environment variables:
 
-* **MONGODB_URL** url to your mongodb connection
+* **MONGODB_URI** url to your mongodb connection
 * **PORT** port on which server will be run (default is 3000)
 * **NODE_ENV** specify **production**, if not in development use
 
