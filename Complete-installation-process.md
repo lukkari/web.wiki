@@ -1,12 +1,12 @@
 ## Contents
 
 1. [Install](#install)
-  1. Node.js
-  2. MongoDB
-2. Copy project
-3. Build project
-4. Setup environments
-5. Run application
+  1. [Node.js](#nodejs)
+  2. [MongoDB](#mongodb)
+2. [Copy project](#copy-project)
+3. [Build project](#build-project)
+4. [Setup environments](#setup-environments)
+5. [Run application](#run-application)
 
 ## Install
 
