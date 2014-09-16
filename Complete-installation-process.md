@@ -1,8 +1,26 @@
-## Install Node.js
+## Contents
+
+1. [Install](#install)
+  1. Node.js
+  2. MongoDB
+2. Copy project
+3. Build project
+4. Setup environments
+5. Run application
+
+## Install
+
+### Node.js
 
 This can be done by navigating to their official web-page. Where you can find platform specific instructions.
 
 http://nodejs.org/
+
+### MongoDB
+
+Mongo Database is open-source document database. All installation instructions could be on their official web-page.
+
+http://www.mongodb.org/
 
 
 ## Copy project
