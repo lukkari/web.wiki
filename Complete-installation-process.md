@@ -16,11 +16,14 @@ This can be done by navigating to their official web-page. Where you can find pl
 
 http://nodejs.org/
 
+**Note:** application require Node.js to be v0.10.x
+
 ### MongoDB
 
 Mongo Database is open-source document database. All installation instructions could be on their official web-page.
 
 http://www.mongodb.org/
+
 
 
 ## Copy project
