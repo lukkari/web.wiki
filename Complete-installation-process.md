@@ -56,7 +56,7 @@ Using gulp you need to run these commands:
 4. `gulp min-js` (for production only)
 5. `gulp min-css` (for production only)
 
-Complete list of gulp commands and descriptions could be found here: [link]
+Complete list of gulp commands and descriptions could be found here: [Gulp tasks](https://github.com/zaynetro/lukkari/wiki/Gulp-tasks)
 
 
 ## Setup environments
