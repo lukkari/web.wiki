@@ -40,7 +40,7 @@ Or you can download latest release from the releases tab on GitHub: https://gith
 
 Go to your project folder `cd lukkari`
 
-With the installation of Node.js NPM (Node Packet Manager) is also installed. To make Lukkari work you need to build it first.
+With the installation of Node.js [NPM](//npmjs.org) (Node Packet Manager) is also installed. To make Lukkari work you need to build it first.
 
 Run `npm install` command from the terminal. All required packages will be installed.
 
@@ -56,7 +56,7 @@ Using gulp you need to run these commands:
 4. `gulp min-js` (for production only)
 5. `gulp min-css` (for production only)
 
-Complete list of gulp commands and descriptions could be found here: [Gulp tasks](https://github.com/zaynetro/lukkari/wiki/Gulp-tasks)
+Complete list of gulp commands and descriptions could be found here: [Gulp tasks](//github.com/zaynetro/lukkari/wiki/Gulp-tasks)
 
 
 ## Setup environments
