@@ -17,7 +17,7 @@
 
 1. `npm install -g n` Node version controll
 2. `npm install -g gulp` Gulp
-3. `npm install -g nodemon` Nodemon???
+3. `npm install -g forever` Forever
 
 ## Upgrages
 
