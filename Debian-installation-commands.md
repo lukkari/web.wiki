@@ -52,3 +52,9 @@
 6. `sudo web`
 7. **For test purpose:** `git clone https://github.com/dickeyxxx/node-hello-world`
 8. `git clone https://github.com/zaynetro/lukkari.git`
+
+**To host node.js app on port 80 without nginx:**(redirect from 80 to 8080)
+* `sudo iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080`
+
+**Undo:**
+* `sudo iptables -D PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080 `
