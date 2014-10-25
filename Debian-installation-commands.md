@@ -43,9 +43,9 @@
 
 ### Configure dependencies
 
-1. n `npm install -g n`
-2. gulp `npm install -g gulp`
-3. forever `npm install -g forever`
+1. n `sudo npm install -g n`
+2. gulp `sudo npm install -g gulp`
+3. forever `sudo npm install -g forever`
 
 ### Set up app
 
