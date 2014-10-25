@@ -1,5 +1,10 @@
 # Plan
 
+### Locales
+
+1. Set up locales
+  * `sudo dpkg-reconfigure locales`
+
 ### Git
 
 1. Install
@@ -30,9 +35,9 @@
 ### Node.js
 
 1. Install curl if missing
-  * `apt-get install curl`
+  * `sudo apt-get install curl`
 2. Download node.js
-  * `curl -sL https://deb.nodesource.com/setup | bash -`
+  * `sudo curl -sL https://deb.nodesource.com/setup | sudo bash -`
 3. Install Node.js
   * `sudo apt-get install -y nodejs`
 
