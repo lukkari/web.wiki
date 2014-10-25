@@ -3,7 +3,7 @@
 ### Git
 
 1. Install
-  * `apt-get install git`
+  * `sudo apt-get install git`
 2. Configure (**not for root**)
   * `git config --global user.name "YOUR NAME"`
   * `git config --global user.email "YOUR EMAIL ADDRESS"`
