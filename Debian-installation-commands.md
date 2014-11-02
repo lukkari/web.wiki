@@ -67,7 +67,11 @@
 2. `mkdir www && cd www`
 3. `git clone https://github.com/zaynetro/lukkari.git`
 4. `cd lukkari`
-5. `sh start.sh`
+5. `gulp jade`
+6. `gulp templates`
+7. `gulp min-css`
+8. `gulp min-js`
+9. `sh start.sh`
 
 
 ## Other
