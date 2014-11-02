@@ -3,12 +3,12 @@
 ### Locales
 
 1. Set up locales
-  * `sudo dpkg-reconfigure locales`
+  * `dpkg-reconfigure locales`
 
 ### Git
 
 1. Install
-  * `sudo apt-get install git`
+  * `apt-get install git`
 2. Configure (**not for root**)
   * `git config --global user.name "YOUR NAME"`
   * `git config --global user.email "YOUR EMAIL ADDRESS"`
@@ -18,15 +18,15 @@
 **Be sure to have more than 4GB for /var folder (or 500MB using smallfiles)**
 
 1. Import PGP key
-  * `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10`
+  * `apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10`
 2. Create a /etc/apt/sources.list.d/mongodb.list file
   * `echo 'deb http://downloads-distro.mongodb.org/repo/debian-sysvinit dist 10gen' | sudo tee /etc/apt/sources.list.d/mongodb.list`
 3. Reload package database
-  * `sudo apt-get update`
+  * `apt-get update`
 4. Install packages
-  * `sudo apt-get install mongodb-10gen`
+  * `apt-get install mongodb-10gen`
 5. Start MongoDB service
-  * `sudo /etc/init.d/mongodb start`
+  * `/etc/init.d/mongodb start`
 6. Check logs in `/var/log/mongodb/mongodb.log`
 7. **For small files:**
   * Add `smallfiles = true` to `/etc/mongodb.conf`
@@ -35,31 +35,70 @@
 ### Node.js
 
 1. Install curl if missing
-  * `sudo apt-get install curl`
+  * `apt-get install curl`
 2. Download node.js
-  * `sudo curl -sL https://deb.nodesource.com/setup | sudo bash -`
+  * `curl -sL https://deb.nodesource.com/setup | sudo bash -`
 3. Install Node.js
-  * `sudo apt-get install -y nodejs`
+  * `apt-get install nodejs`
+
+### Nginx
+
+1. Install
+  * `apt-get install nginx`
+2. Configure
+  * `cd /etc/nginx/sites-available/`
+  * `nano lukkari.local`
+  * Paste configuration *(can be found in the end of this document)*
+  * `cd ../sites-enabled`
+  * `ln -s /etc/nginx/sites-available/lukkari.local lukkari.local`
+  * `rm default`
+3. Reload
+  * `/etc/init.d/nginx reload`
 
 ### Configure dependencies
 
-1. n `sudo npm install -g n`
-2. gulp `sudo npm install -g gulp`
-3. forever `sudo npm install -g forever`
+1. n `npm install -g n`
+2. gulp `npm install -g gulp`
+3. forever `npm install -g forever`
 
 ### Set up app
 
-1. Create web user `useradd -mrU web`
-2. `mkdir /var/www`
-3. `chown web /var/www`
-4. `chgrp web /var/www`
-5. `cd /var/www`
-6. `sudo web`
-7. **For test purpose:** `git clone https://github.com/dickeyxxx/node-hello-world`
-8. `git clone https://github.com/zaynetro/lukkari.git`
+1. `cd ~/`
+2. `mkdir www && cd www`
+3. `git clone https://github.com/zaynetro/lukkari.git`
+4. `cd lukkari`
+5. `sh start.sh`
+
+
+## Other
 
 **To host node.js app on port 80 without nginx:**(redirect from 80 to 8080)
 * `sudo iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080`
 
 **Undo:**
 * `sudo iptables -D PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080 `
+
+### Nginx configuration
+
+```
+upstream app_cluster_1 {
+        server 127.0.0.1:8000;
+}
+
+
+server {
+        listen 0.0.0.0:80;
+        server_name lukkari.local lukkari;
+        access_log /var/log/nginx/lukkari.log;
+
+        location / {
+          proxy_set_header X-Real-IP $remote_addr;
+          proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+          proxy_set_header Host $http_host;
+          proxy_set_header X-NginX-Proxy true;
+
+          proxy_pass http://app_cluster_1/;
+          proxy_redirect off;
+        }
+}
+```
