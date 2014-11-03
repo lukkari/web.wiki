@@ -69,14 +69,17 @@
 ### Set up app
 
 1. `cd ~/`
-2. `mkdir www && cd www`
-3. `git clone https://github.com/zaynetro/lukkari.git`
-4. `cd lukkari`
-5. `gulp jade`
-6. `gulp templates`
-7. `gulp min-css`
-8. `gulp min-js`
-9. `sh start.sh`
+2. `mkdir logs`
+3. `mkdir www && cd www`
+4. `git clone https://github.com/zaynetro/lukkari.git`
+5. `cd lukkari`
+6. `npm install`
+7. `gulp jade`
+8. `gulp templates`
+9. `gulp min-css`
+10. `gulp min-js`
+11. Specify mongodb uri in `bin/forever`
+12. `bin/forever`
 
 
 ## Other
