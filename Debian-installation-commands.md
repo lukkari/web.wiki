@@ -55,6 +55,11 @@
 3. Reload
   * `/etc/init.d/nginx reload`
 
+### Apache2
+
+1. Disable apache2
+  * `update-rc.d apache2 disable`
+
 ### Configure dependencies
 
 1. n `npm install -g n`
