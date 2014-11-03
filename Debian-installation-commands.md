@@ -69,17 +69,16 @@
 ### Set up app
 
 1. `cd ~/`
-2. `mkdir logs`
-3. `mkdir www && cd www`
-4. `git clone https://github.com/zaynetro/lukkari.git`
-5. `cd lukkari`
-6. `npm install`
-7. `gulp jade`
-8. `gulp templates`
-9. `gulp min-css`
-10. `gulp min-js`
-11. Specify mongodb uri in `bin/forever`
-12. `nohup bin/forever > server.log &` [Source](https://stackoverflow.com/questions/4797050/how-to-run-process-as-background-and-never-die)
+2. `mkdir www && cd www`
+3. `git clone https://github.com/zaynetro/lukkari.git`
+4. `cd lukkari`
+5. `npm install`
+6. `gulp jade`
+7. `gulp templates`
+8. `gulp min-css`
+9. `gulp min-js`
+10. Specify mongodb uri in `bin/forever`
+11. `nohup bin/forever > logs/server.log &` [Source](https://stackoverflow.com/questions/4797050/how-to-run-process-as-background-and-never-die)
 
 
 ## Other
