@@ -79,7 +79,7 @@
 9. `gulp min-css`
 10. `gulp min-js`
 11. Specify mongodb uri in `bin/forever`
-12. `bin/forever`
+12. `nohup bin/forever &` [Source](https://stackoverflow.com/questions/4797050/how-to-run-process-as-background-and-never-die)
 
 
 ## Other
