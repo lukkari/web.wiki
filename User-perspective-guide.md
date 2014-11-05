@@ -4,24 +4,24 @@
 
 ### For everyone
 
-* Home
-* Search
-* Schedule
-* Today schedule
-* Log in
-* Sign up
+* [Home](#home)
+* [Search](#search)
+* [Schedule](#schedule)
+* [Today schedule](#today-schedule)
+* [Log in](#log-in)
+* [Sign up](#sign-up)
 
 ### For registered users
 
-* User schedule
-* Profile
-* Select group
+* [User schedule](#user-schedule)
+* [Profile](#profile)
+* [Select group](#select-group)
 
 ### For admins
 
-* Manage dashboard
-* Parser
-* Database model
+* [Manage dashboard](#manage-dashboard)
+* [Parser](#parser)
+* [Database model](#database-model)
 
 ## Pages
 
