@@ -12,7 +12,7 @@ Launch browserify on `app/source/*/*page.js`
 
 ### gulp min-js
 
-Launch browserify and uglify(minify js) on `app/source/*/*page.js`
+Launch uglify(minify js) on `app/public/js/**/*.js`
 
 ### gulp min-css
 
