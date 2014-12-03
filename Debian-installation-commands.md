@@ -75,10 +75,11 @@
 5. `npm install`
 6. `gulp jade`
 7. `gulp templates`
-8. `gulp min-css`
-9. `gulp min-js`
-10. Specify mongodb uri in `bin/forever`
-11. `nohup bin/forever > logs/server.log &` [Source](https://stackoverflow.com/questions/4797050/how-to-run-process-as-background-and-never-die)
+8. `gulp scripts`
+9. `gulp min-css`
+10. `gulp min-js`
+11. Specify mongodb uri in `bin/forever`
+12. `nohup bin/forever > logs/server.log &` [Source](https://stackoverflow.com/questions/4797050/how-to-run-process-as-background-and-never-die)
 
 
 ## Other
