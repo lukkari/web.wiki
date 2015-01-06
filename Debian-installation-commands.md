@@ -93,7 +93,7 @@
 ### Nginx configuration
 
 ```
-upstream app_cluster_1 {
+upstream lukkari_web {
         server 127.0.0.1:8000;
 }
 
@@ -112,7 +112,7 @@ server {
           proxy_set_header Host $http_host;
           proxy_set_header X-NginX-Proxy true;
 
-          proxy_pass http://app_cluster_1/;
+          proxy_pass http://lukkari_web;
           proxy_redirect off;
         }
 }
