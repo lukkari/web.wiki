@@ -99,6 +99,7 @@ upstream lukkari_web {
 
 
 server {
+        client_max_body_size 5M;
         listen 0.0.0.0:80;
         server_name lukkari.local lukkari;
         access_log /var/log/nginx/lukkari.log;
